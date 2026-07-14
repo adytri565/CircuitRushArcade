@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Karting/Scenes/IntroMenu.unity
+    path: Assets/IntroMenu.unity
     guid: d29260d8d84c94bd7ac95807b3da99d4
   - enabled: 1
     path: Assets/Karting/Scenes/MainScene.unity
@@ -17,4 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Karting/Scenes/WinScene.unity
     guid: d6801f2e59f75ee4b919cf5da4e48e3b
+  - enabled: 1
+    path: Assets/Karting/Scenes/Level2_Extreme.unity
+    guid: 5390377a3e69bed478381ee043dd1e69
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
